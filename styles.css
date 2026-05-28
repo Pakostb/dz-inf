@@ -1,0 +1,70 @@
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #12213f, #6c0bec);
+}
+
+.container{
+    max-width: 700px;
+}
+
+.img-container{
+    background: #fff;
+    border-radius: 25px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    text-align: center;
+}
+
+#mainImage{
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+/* Счётчик сверху */
+.count-container{
+    text-align: center;
+    margin-top: 20px;
+}
+
+#count{
+    font-size: 28px;
+    color: white;
+    font-weight: bold;
+    background: rgba(255,255,255,0.15);
+    padding: 10px 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    display: inline-block;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.controller-container{
+    margin-top: 20px;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.btn{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    font-size: 28px;
+    transition: 0.2s;
+}
+
+.btn:hover{
+    transform: scale(1.1);
+}
